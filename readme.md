@@ -15,14 +15,22 @@ A cada clique no símbolo, a cor de fundo do app muda e o ícone é atualizado.
         </tr>
     </table>
 
-![Mobile](assets/pictures/mobile.gif)
+<div style="display: flex; align-items: center; gap: 20px;">
 
- ##  🚀 Funcionalidades
+  <img src="assets/pictures/mobile.gif" alt="Mobile" style="height: 250px; border-radius: 8px;" />
 
-✅ Alterar o estado da lanterna ao toque
-✅ Alternar a imagem entre ligada e desligada
-✅ Mudar dinamicamente a cor de fundo
-✅ Interface simples e intuitiva
+  <div>
+    <h2>🚀 Funcionalidades</h2>
+    <ul>
+      <li>Alterar o estado da lanterna ao toque</li>
+      <li>Alternar a imagem entre ligada e desligada</li>
+      <li>Mudar dinamicamente a cor de fundo</li>
+      <li>Interface simples e intuitiva</li>
+    </ul>
+  </div>
+
+</div>
+
 
 ## 🛠️ Tecnologias Utilizadas
 
