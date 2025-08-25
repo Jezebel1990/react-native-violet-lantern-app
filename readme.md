@@ -15,10 +15,6 @@ A cada clique no símbolo, a cor de fundo do app muda e o ícone é atualizado.
         </tr>
     </table>
 
-<div style="display: flex; align-items: center; gap: 20px;">
-
-  <img src="assets/pictures/mobile.gif" alt="Mobile" style="height: 250px; border-radius: 8px;" />
-
   <div>
     <h2>🚀 Funcionalidades</h2>
     <ul>
@@ -29,7 +25,7 @@ A cada clique no símbolo, a cor de fundo do app muda e o ícone é atualizado.
     </ul>
   </div>
 
-</div>
+  <img src="assets/pictures/mobile.gif" alt="Mobile" style="height: 250px; border-radius: 8px; margin: 20px" />
 
 
 ## 🛠️ Tecnologias Utilizadas
