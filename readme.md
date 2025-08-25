@@ -25,7 +25,7 @@ A cada clique no símbolo, a cor de fundo do app muda e o ícone é atualizado.
     </ul>
   </div>
 
-  <img src="assets/pictures/mobile.gif" alt="Mobile" style="height: 250px; border-radius: 8px; margin: 20px" />
+  <img src="assets/pictures/mobile.gif" alt="Mobile" style="height: 250px; border-radius: 8px; margin: 25px" />
 
 
 ## 🛠️ Tecnologias Utilizadas
